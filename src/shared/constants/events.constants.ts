@@ -1,0 +1,9 @@
+export const EVENT_PATIENT_CREATED = 'patient.created';
+export const EVENT_INVOICE_CREATED = 'invoice.created';
+export const EVENT_INVOICE_PAID = 'invoice.paid';
+export const EVENT_LAB_ORDERED = 'lab.ordered';
+export const EVENT_PRESCRIPTION_GENERATED = 'prescription.generated';
+export const EVENT_ADMISSION_COMPLETED = 'admission.completed';
+export const EVENT_WORKFLOW_TRANSITIONED = 'workflow.transitioned';
+export const EVENT_JOURNAL_CREATED = 'journal.created';
+export const EVENT_PAYMENT_RECORDED = 'payment.recorded';
